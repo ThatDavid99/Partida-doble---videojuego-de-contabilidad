@@ -1,0 +1,2 @@
+Analista de Costos: Bienvenido al laboratorio financiero. Aquí calculamos costos unitarios, rentabilidad y punto de equilibrio.
+Analista de Costos: Si produces 12.000 botellas con $60 millones de costo... ¿cuánto cuesta cada unidad?

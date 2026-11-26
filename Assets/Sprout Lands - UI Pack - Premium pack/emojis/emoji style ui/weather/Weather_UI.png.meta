@@ -659,7 +659,29 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Weather_UI_0: -1790739255854585008
+      Weather_UI_1: 1820117022477706266
+      Weather_UI_10: -6827868796606664539
+      Weather_UI_11: -5499687624069387888
+      Weather_UI_12: 1514743927864737273
+      Weather_UI_13: 2846182090505680579
+      Weather_UI_14: -2409293067768006768
+      Weather_UI_15: 7119768007397863008
+      Weather_UI_16: 9079093072145603657
+      Weather_UI_17: 337591346500829643
+      Weather_UI_18: 5949228547386847982
+      Weather_UI_19: 4969493677970580013
+      Weather_UI_2: -1857206630735074763
+      Weather_UI_20: 3656470977337948472
+      Weather_UI_21: -8574210074302086302
+      Weather_UI_3: 8763512737620061748
+      Weather_UI_4: 4040774237160757919
+      Weather_UI_5: -3436623344195030844
+      Weather_UI_6: -5827469043821607289
+      Weather_UI_7: 1641198340982819130
+      Weather_UI_8: 7230706936199018643
+      Weather_UI_9: 5395933156481610874
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

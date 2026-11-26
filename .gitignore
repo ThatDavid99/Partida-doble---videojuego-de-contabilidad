@@ -53,3 +53,12 @@ crashlytics-build.properties
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Copias de seguridad, capturas y archivos locales del proyecto
+/_Backups/
+/ProfilerCaptures/
+/Screenshots/
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
+*.slnx
+.vsconfig

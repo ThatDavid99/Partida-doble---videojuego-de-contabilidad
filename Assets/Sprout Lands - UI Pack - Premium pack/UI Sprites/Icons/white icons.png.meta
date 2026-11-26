@@ -163,7 +163,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -177,7 +177,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -201,7 +201,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -1184,7 +1184,50 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      white icons_0: -4321866966925511065
+      white icons_1: -1848262699724165021
+      white icons_10: -3577803810799510554
+      white icons_11: 7791302417662000969
+      white icons_12: 131306889683322403
+      white icons_13: -8296991305702965994
+      white icons_14: -8286467642809576519
+      white icons_15: 7286319691059759279
+      white icons_16: 1892061197650281486
+      white icons_17: -1495979116100862316
+      white icons_18: 8944782747824876860
+      white icons_19: 5435040265133975134
+      white icons_2: -8765648617134975457
+      white icons_20: -5312285540167082534
+      white icons_21: 7942762328760511991
+      white icons_22: 6930182367330185117
+      white icons_23: -4695672260671686166
+      white icons_24: -9039290526879947776
+      white icons_25: -1065981946578804897
+      white icons_26: -7482854891533347576
+      white icons_27: 8769747902724198163
+      white icons_28: -637665995433627904
+      white icons_29: -1393353813495461801
+      white icons_3: 7717697863676519553
+      white icons_30: 7847239513285154321
+      white icons_31: 4971555812518107425
+      white icons_32: 6079119140782444556
+      white icons_33: 6324493389508654890
+      white icons_34: 1387826292268317138
+      white icons_35: 6018804133707492806
+      white icons_36: 815911637260042008
+      white icons_37: 8850235736291479076
+      white icons_38: -99212950597678412
+      white icons_39: -5599112188971035882
+      white icons_4: -2339387304026296458
+      white icons_40: -3998815480727286814
+      white icons_41: 412012521074426643
+      white icons_42: -6445625366657816328
+      white icons_5: 9078979685615216165
+      white icons_6: 3760790968801699363
+      white icons_7: -5640462189228122165
+      white icons_8: -5352765217455794679
+      white icons_9: 6824519117276956291
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

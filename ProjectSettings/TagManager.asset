@@ -4,10 +4,10 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Ground
-  - Trees
-  - Woods
+  - Tree
+  - NPC
   - Pier
+  - Ground
   layers:
   - Default
   - TransparentFX
@@ -15,10 +15,10 @@ TagManager:
   - Ground
   - Water
   - UI
-  - Player
-  - Objects
-  - Woods
   - Boat
+  - Player
+  - Obstacle
+  - 
   - 
   - 
   - 
@@ -46,28 +46,26 @@ TagManager:
     uniqueID: 0
     locked: 0
   - name: Water
-    uniqueID: 2348846303
+    uniqueID: 3079981725
     locked: 0
   - name: Ground
-    uniqueID: 2107490989
-    locked: 0
-  - name: Trees
-    uniqueID: 1339828327
-    locked: 0
-  - name: Buildings
-    uniqueID: 1248534113
-    locked: 0
-  - name: Characters
-    uniqueID: 2756044605
+    uniqueID: 12916099
     locked: 0
   - name: Player
-    uniqueID: 2110761827
+    uniqueID: 65489129
     locked: 0
-  - name: Woods
-    uniqueID: 1025955017
+  - name: Tres
+    uniqueID: 1156007365
+    locked: 0
+  - name: Buildings
+    uniqueID: 3351556387
+    locked: 0
+  - name: Npc
+    uniqueID: 1450825269
     locked: 0
   - name: UI
-    uniqueID: 4257268441
+    uniqueID: 2376190567
     locked: 0
   m_RenderingLayers:
   - Default
+  m_MigratedRenderPipelines: []

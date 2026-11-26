@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94a4efdbe7bada44eb8855fa39a8862e, type: 3}
+  m_Name: PartidaDobleAudio
+  m_EditorClassIdentifier: Assembly-CSharp::PartidaDoble.AudioLibrary
+  musicaMenu: {fileID: 8300000, guid: 23d056edd5bd4ab5ba936ace7f177d23, type: 3}
+  musicaJuego: {fileID: 8300000, guid: 7c5d155e1e2f48969de8bcb844f03e7c, type: 3}
+  clic: {fileID: 8300000, guid: 414b1dba5ddb3fe4b8c5cd8519517b62, type: 3}
+  correcto: {fileID: 8300000, guid: 0c9772e4340caf548b172278c9d3abb2, type: 3}
+  incorrecto: {fileID: 8300000, guid: 1fc8c31d30ecce24284a4fd708e3291b, type: 3}
+  islaHabilitada: {fileID: 8300000, guid: 60673122089ac9e4eb02d141a62134d0, type: 3}
+  insignia: {fileID: 8300000, guid: 8b9705e7f5bd21b45b5ee63a81902bc4, type: 3}
+  compra: {fileID: 8300000, guid: e863a12f305fb854db689df520f9ceea, type: 3}
+  guardado: {fileID: 0}

@@ -1,0 +1,24 @@
+¡Bienvenido a Partida Doble!
+Acompaña a ContaBunny, un conejito aprendiz de contador, en su viaje por un archipiélago de cinco islas: la isla base y cuatro islas temáticas (Contabilidad, Costos, Tributaria e Integración).
+---
+Desplazamiento
+Mueve a ContaBunny con las teclas W, A, S, D o con las flechas del teclado.
+Para viajar entre islas, acércate al bote en un muelle y pulsa E para subir o bajar. En el bote también te mueves con W, A, S, D.
+---
+Habitantes y retos
+Acércate a un habitante y pulsa E para hablar con él. Puedes cerrar cualquier diálogo con la X o con la tecla Esc.
+Si el habitante tiene un reto, te preguntará si deseas aceptarlo. Cada reto presenta una situación y una pregunta con cuatro opciones de respuesta.
+La forma de responder cambia en cada reto: atrapar, buscar, recoger, clasificar, apuntar y otros minijuegos. Antes de comenzar verás sus instrucciones y, mientras juegas, una ayuda en la parte superior de la pantalla. Algunos retos empiezan con una breve escena: avanza los diálogos con Espacio o con un clic.
+---
+Respuestas, puntos y avance
+Si aciertas, ganas una cantidad fija de puntos. Si te equivocas, verás cuál era la respuesta correcta y deberás repetir el reto; las opciones cambiarán de orden. Nunca se descuentan puntos.
+Algunos retos tienen tiempo límite: si se acaba, también deberás repetirlo.
+Arriba a la izquierda verás tus puntos y tu porcentaje de avance. En Misiones (arriba a la derecha) puedes ver los retos de la isla en la que estás.
+---
+Islas, tienda e insignias
+Cada isla se habilita solo cuando completas todos los retos de la anterior.
+Con tus puntos puedes comprar emoticonos en la tienda (tecla T) y mostrarlos con la tecla Q. Al cumplir logros ganarás insignias, que puedes consultar con la tecla I.
+---
+Pausa y guardado
+Pulsa Esc o P para pausar. Desde la pausa puedes volver a ver este tutorial y ajustar el volumen.
+Tu progreso se guarda automáticamente al completar un reto, al cambiar de isla y al comprar en la tienda; verás el aviso "Partida guardada". Si sales en medio de un reto, continuarás desde el último punto de guardado.

@@ -1,0 +1,2 @@
+CostBot 3000: ¡Producción restablecida! Gracias a tus cálculos, la fábrica vuelve a funcionar.
+CostBot 3000: Los costos no solo se calculan... se usan para decidir. Tu lancha está lista para la siguiente isla.

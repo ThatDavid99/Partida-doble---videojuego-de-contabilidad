@@ -159,7 +159,9 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      stars in wood_0: 4300600870999440006
+      stars in wood_1: 2328395093033957362
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

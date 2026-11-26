@@ -1,0 +1,642 @@
+fileFormatVersion: 2
+guid: bcf926926a9cf72429f4e4daae6ed412
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6238684755279843394
+    second: desierto_0
+  - first:
+      213: 6462868005275395738
+    second: desierto_1
+  - first:
+      213: -8537639377048168087
+    second: desierto_2
+  - first:
+      213: -7981338766227777547
+    second: desierto_3
+  - first:
+      213: -812583221470336169
+    second: desierto_4
+  - first:
+      213: -2064700884324830940
+    second: desierto_5
+  - first:
+      213: 7494527744509515758
+    second: desierto_6
+  - first:
+      213: -8989482189823899380
+    second: desierto_7
+  - first:
+      213: -2763538214994395900
+    second: desierto_8
+  - first:
+      213: -1757902364448553023
+    second: desierto_9
+  - first:
+      213: 7622278103836900495
+    second: desierto_10
+  - first:
+      213: -3573217741509789872
+    second: desierto_11
+  - first:
+      213: -3998725992373401645
+    second: desierto_12
+  - first:
+      213: 5233428443068151554
+    second: desierto_13
+  - first:
+      213: -1133934434825969544
+    second: desierto_14
+  - first:
+      213: -5548120771869912801
+    second: desierto_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: desierto_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -9.5, y: -13.5}
+        - {x: 2.5, y: -13.5}
+        - {x: 3.5, y: -3.5}
+        - {x: 10.5, y: 2.5}
+        - {x: 4.5, y: 14.5}
+        - {x: -10.5, y: 7.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24099102bb2449650800000000000000
+      internalID: 6238684755279843394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 49
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -1.5, y: -13.5}
+        - {x: 4.5, y: -13.5}
+        - {x: 4.5, y: -1.5}
+        - {x: -1.5, y: -1.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: a966da48538b0b950800000000000000
+      internalID: 6462868005275395738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_2
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 80
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -8, y: -7}
+        - {x: 8, y: -7}
+        - {x: 8, y: 2}
+        - {x: -8, y: 2}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96918ae8836348980800000000000000
+      internalID: -8537639377048168087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_3
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 80
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -10.5, y: -1.5}
+        - {x: -6.5, y: -3.5}
+        - {x: -5.5, y: -12.5}
+        - {x: 4.5, y: -12.5}
+        - {x: 10.5, y: -5.5}
+        - {x: 10.5, y: 5.5}
+        - {x: -10.5, y: 6.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f750f6dda69c3190800000000000000
+      internalID: -7981338766227777547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 80
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -6.5, y: -14.5}
+        - {x: 3.5, y: -14.5}
+        - {x: 7.5, y: 10.5}
+        - {x: -6.5, y: 10.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b61d58ddf19b4f0800000000000000
+      internalID: -812583221470336169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_5
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 80
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -6, y: -11}
+        - {x: 6, y: -11}
+        - {x: 9, y: 3}
+        - {x: 3, y: -1}
+        - {x: 4, y: 6}
+        - {x: -2, y: 6}
+        - {x: -2, y: -2}
+        - {x: -9, y: 3}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42132662c75b853e0800000000000000
+      internalID: -2064700884324830940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_6
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 80
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -6, y: -6}
+        - {x: 6, y: -6}
+        - {x: 6, y: 0}
+        - {x: -6, y: 0}
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee79cc2a649e10860800000000000000
+      internalID: 7494527744509515758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_7
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 80
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3, y: -7.5}
+        - {x: 3, y: -7.5}
+        - {x: 3, y: 2.5}
+        - {x: -3, y: 2.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0988d0a391fe3380800000000000000
+      internalID: -8989482189823899380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 24, y: 23.5}
+        - {x: -24, y: 23.5}
+        - {x: -24, y: -24.5}
+        - {x: 24, y: -24.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40dba04a2a0f5a9d0800000000000000
+      internalID: -2763538214994395900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_9
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 49
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -8, y: -7.5}
+        - {x: 8, y: -7.5}
+        - {x: 9, y: 1.5}
+        - {x: -9, y: 1.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c789310d1daa97e0800000000000000
+      internalID: -1757902364448553023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_10
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 49
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -7.5, y: -8.5}
+        - {x: 7.5, y: -8.5}
+        - {x: 10.5, y: 3.5}
+        - {x: -10.5, y: 3.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8cbf660d85c7c960800000000000000
+      internalID: 7622278103836900495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_11
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 49
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -3.5, y: -7.5}
+        - {x: 3.5, y: -7.5}
+        - {x: 3.5, y: 2.5}
+        - {x: -3.5, y: 2.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0577f245561696ec0800000000000000
+      internalID: -3573217741509789872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_12
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 49
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -7.5, y: -8.5}
+        - {x: 7.5, y: -8.5}
+        - {x: 7.5, y: 1.5}
+        - {x: -7.5, y: 1.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7467665eba188c0800000000000000
+      internalID: -3998725992373401645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_13
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 0
+        width: 71
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 12.5, y: -19}
+        - {x: 15.5, y: -26}
+        - {x: 22.5, y: -26}
+        - {x: 23.5, y: -11}
+        - {x: 19.5, y: -13}
+        - {x: 18.5, y: -18}
+        - {x: 14.5, y: -13}
+        - {x: 8.5, y: -11}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 207b08ae07fd0a840800000000000000
+      internalID: 5233428443068151554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_14
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 16
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 8, y: 0.5}
+        - {x: 3, y: 6.5}
+        - {x: -3, y: 6.5}
+        - {x: -8, y: 2.5}
+        - {x: -8, y: -4.5}
+        - {x: -7, y: -6.5}
+        - {x: 8, y: -6.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8706d9da3a47340f0800000000000000
+      internalID: -1133934434825969544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: desierto_15
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 16
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 12.5, y: -2.5}
+        - {x: 7.5, y: 9.5}
+        - {x: 4.5, y: 10.5}
+        - {x: -6.5, y: 10.5}
+        - {x: -12.5, y: -3.5}
+        - {x: -12.5, y: -10.5}
+        - {x: 12.5, y: -10.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: f115abd9d8d1103b0800000000000000
+      internalID: -5548120771869912801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4170df0ae9464df40899da5fa823530c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      desierto_0: 6238684755279843394
+      desierto_1: 6462868005275395738
+      desierto_10: 7622278103836900495
+      desierto_11: -3573217741509789872
+      desierto_12: -3998725992373401645
+      desierto_13: 5233428443068151554
+      desierto_14: -1133934434825969544
+      desierto_15: -5548120771869912801
+      desierto_2: -8537639377048168087
+      desierto_3: -7981338766227777547
+      desierto_4: -812583221470336169
+      desierto_5: -2064700884324830940
+      desierto_6: 7494527744509515758
+      desierto_7: -8989482189823899380
+      desierto_8: -2763538214994395900
+      desierto_9: -1757902364448553023
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

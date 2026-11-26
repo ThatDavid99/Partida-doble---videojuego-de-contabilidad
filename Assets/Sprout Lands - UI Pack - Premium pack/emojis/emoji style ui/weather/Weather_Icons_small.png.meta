@@ -559,7 +559,25 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Weather_Icons_small_0: -1271035615462230446
+      Weather_Icons_small_1: 7497223613959541448
+      Weather_Icons_small_10: -276308166901588394
+      Weather_Icons_small_11: 3024617920263036382
+      Weather_Icons_small_12: -1383964600801349541
+      Weather_Icons_small_13: 6008500918131484241
+      Weather_Icons_small_14: 7209396202851886760
+      Weather_Icons_small_15: -4472217420817114518
+      Weather_Icons_small_16: 5280548142375064711
+      Weather_Icons_small_17: -1505631927059980505
+      Weather_Icons_small_2: 1654156611220338334
+      Weather_Icons_small_3: -3125748227060218771
+      Weather_Icons_small_4: 4804351728518950635
+      Weather_Icons_small_5: 2859818164159088129
+      Weather_Icons_small_6: -4571231583577602984
+      Weather_Icons_small_7: -2255021654808533505
+      Weather_Icons_small_8: 4062889265709608905
+      Weather_Icons_small_9: -8993022484363445769
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

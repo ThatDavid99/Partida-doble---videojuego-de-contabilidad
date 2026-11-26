@@ -259,7 +259,13 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Hearts in wood_0: 280527351599905731
+      Hearts in wood_1: 5797321983897602798
+      Hearts in wood_2: 8110799890108854770
+      Hearts in wood_3: 5538267223629868827
+      Hearts in wood_4: 665231797915621589
+      Hearts in wood_5: 1041441931252077884
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,0 +1,2 @@
+Jefa de Planta: Cada máquina de esta sala representa un sistema de costeo: por órdenes, por procesos, ABC y estándar.
+Jefa de Planta: Tengo un caso empresarial y debo activar la máquina correcta.

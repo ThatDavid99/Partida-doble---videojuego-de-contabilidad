@@ -1,0 +1,1140 @@
+{
+  "_nota": "Banco de preguntas del equipo de investigación. Cada isla usa los retos indicados en su configuración (Assets/PartidaDoble/Islas). Para cambiar un reto basta con editar este archivo o cambiar los identificadores de la isla; no hace falta modificar el código. 'correcta' es la letra de la opción correcta en el orden escrito aquí (en el juego las opciones se muestran en orden aleatorio). 'tiempoLimite' en segundos; 0 = sin límite. 'dinamica' indica cómo se elige la respuesta: seleccion (botones), persecucion (atrapar al pollo correcto), busqueda (encontrar y entregar el documento correcto), lluvia (atrapar la respuesta que cae), clasificacion (arrastrar la ficha al casillero correcto), recoleccion (recoger las frutas de la respuesta), empujar (llevar el cofre a la alfombra correcta), punteria (hacer clic en la diana correcta), topos (atrapar la respuesta que se asoma), ruleta (detener la ruleta en el color correcto), vasos (seguir la carta correcta mientras se mezclan), memoria (encontrar las parejas y elegir) o laberinto (llevar la ficha a la salida correcta). Cada reto de las islas usa una dinámica distinta.",
+  "puntosPorReto": 100,
+  "retos": [
+    {
+      "id": "C01",
+      "isla": "contabilidad",
+      "personaje": "Gerente de Eco Andes",
+      "zona": "Mostrador Principal",
+      "situacion": "La empresa \"Eco Andes S.A.S.\", dedicada a la producción de textiles orgánicos, se prepara para una junta de accionistas en la que debe presentar su situación económica al 31 de diciembre de 2024, su contador debe seleccionar el documento más adecuado que muestre en forma estructurada sus activos, pasivos y patrimonio conforme a la normativa NIIF para PYMES.",
+      "pregunta": "¿Cuál de los siguientes informes debe presentar como base principal para sustentar la posición financiera de la empresa en esa fecha?",
+      "opciones": [
+        "Libro diario",
+        "Estado de situación financiera",
+        "Estado de resultados",
+        "Estado de flujo de efectivo"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "El estado de situación financiera presenta de forma estructurada los activos, pasivos y patrimonio en una fecha determinada; por eso sustenta la posición financiera.",
+      "tiempoLimite": 90,
+      "dinamica": "persecucion"
+    },
+    {
+      "id": "C02",
+      "isla": "contabilidad",
+      "personaje": "Encargada de Bodega",
+      "zona": "Zona de Estanterías",
+      "situacion": "La empresa \"Logística y Transporte del Centro S.A.\" obtuvo un préstamo bancario por $300 millones para la compra de una flota de camiones, con un plazo de pago de siete años, al realizar el registro contable, el área financiera debe clasificar esta obligación conforme al marco NIIF.",
+      "pregunta": "¿En qué categoría del estado de situación financiera debe reconocerse este pasivo?",
+      "opciones": [
+        "Pasivos corrientes",
+        "Activos no corrientes",
+        "Pasivos no corrientes",
+        "Ingresos diferidos"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "Las obligaciones con vencimiento superior a doce meses se clasifican como pasivos no corrientes; el préstamo a siete años cumple esa condición.",
+      "tiempoLimite": 0,
+      "dinamica": "clasificacion"
+    },
+    {
+      "id": "C03",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "La junta directiva de la empresa “Tierra Verde Ltda.” quiere evaluar si durante el último trimestre se generaron utilidades o pérdidas netas, el contador, aplicando los lineamientos de la NIIF, decide acudir a un estado financiero que revela los ingresos, costos y gastos del periodo, incluyendo la utilidad o pérdida del ejercicio.",
+      "pregunta": "¿Cuál es el documento que permite analizar esta información?",
+      "opciones": [
+        "Estado de situación financiera",
+        "Estado de resultados integrales",
+        "Estado de cambios en el patrimonio",
+        "Estado de flujo de efectivo"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C04",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "La empresa \"Soluciones Digitales F.G. S.A.S.\" fue constituida con aportes de varios socios y ha acumulado utilidades retenidas durante varios años. Para efectos de presentar estos valores ante la autoridad fiscal y a potenciales inversionistas.",
+      "pregunta": "¿Cuál es la categoría contable que refleja la participación de los socios en la empresa y los resultados acumulados según NIIF?",
+      "opciones": [
+        "Activos",
+        "Pasivos",
+        "Patrimonio",
+        "Costos"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C05",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Una empresa ubicada en Colombia decide adoptar un nuevo marco normativo contable que le permita homologar sus reportes financieros con estándares internacionales, promoviendo transparencia y comparabilidad. Según la legislación vigente.",
+      "pregunta": "¿Cuál es el marco contable que debe aplicar para la presentación de sus estados financieros?",
+      "opciones": [
+        "NIC",
+        "NIIF",
+        "NIA",
+        "PCGA"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C06",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "“Comercializadora Frutal S.A.S.” está en proceso de realizar el cierre contable del ejercicio. Su contador debe identificar aquellas cuentas dentro del activo que representan recursos líquidos o que se espera convertir en efectivo dentro del ciclo operacional o en menos de un año.",
+      "pregunta": "¿Cuál de las siguientes cuentas corresponde a esta definición?",
+      "opciones": [
+        "Maquinaria",
+        "Cuentas por cobrar",
+        "Edificaciones",
+        "Inversiones en subsidiarias"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C07",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una evaluación financiera mensual, el director administrativo solicita un informe que refleje con precisión los movimientos de entrada y salida de efectivo en actividades operativas, de inversión y financiación.",
+      "pregunta": "¿Cuál es el estado financiero que proporciona esta información bajo NIIF?",
+      "opciones": [
+        "Estado de resultados",
+        "Estado de flujo de efectivo",
+        "Estado de situación financiera",
+        "Estado de cambios en el patrimonio"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C08",
+      "isla": "contabilidad",
+      "personaje": "Cajero del Mercado",
+      "zona": "Caja Registradora",
+      "situacion": "La empresa \"Ingeniería Creativa S.A.S.\" reporta en sus libros contables activos totales por $120 millones y pasivos por $45 millones, aplicando la ecuación contable básica de las NIIF.",
+      "pregunta": "¿Cuál debe ser el valor del patrimonio que se presenta en el estado de situación financiera?",
+      "opciones": [
+        "$75 millones",
+        "$165 millones",
+        "$120 millones",
+        "$45 millones"
+      ],
+      "correcta": "A",
+      "retroalimentacion": "Activo = Pasivo + Patrimonio. Patrimonio = $120 millones − $45 millones = $75 millones.",
+      "tiempoLimite": 0,
+      "dinamica": "busqueda"
+    },
+    {
+      "id": "C09",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "“Constructora Altos del Sur S.A.” adquiere una retroexcavadora mediante crédito financiero con vencimiento a cinco años. Para efectos del registro contable, y según los lineamientos de la NIIF para PYMES.",
+      "pregunta": "¿Cómo debe clasificarse esta deuda dentro del estado de situación financiera?",
+      "opciones": [
+        "Pasivo corriente",
+        "Pasivo no corriente",
+        "Gasto operativo",
+        "Ingreso diferido"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C10",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante un proceso de auditoría interna, un asistente contable nuevo pregunta por la sigla NIIF, como parte de su inducción, debe comprender correctamente su significado para aplicar adecuadamente los marcos normativos.",
+      "pregunta": "¿Cuál es la definición correcta de esta sigla según la legislación contable colombiana?",
+      "opciones": [
+        "Normas Internacionales de Inversión Financiera",
+        "Normas Institucionales de Información Fiscal",
+        "Normas Internacionales de Información Financiera",
+        "Ninguna de las anteriores"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C11",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "La empresa \"Café y Cultura S.A.S.\" se encuentra evaluando su situación económica para tomar decisiones de inversión, el área de gerencia solicita un conjunto de documentos que permitan evidenciar la realidad financiera, el rendimiento y los flujos de efectivo del último año fiscal.",
+      "pregunta": "¿Cuál es el conjunto correcto de documentos financieros que deben ser utilizados para este análisis según NIIF?",
+      "opciones": [
+        "Estados financieros",
+        "Informes de ventas",
+        "Contratos laborales",
+        "Reportes del sistema contable"
+      ],
+      "correcta": "A",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C12",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "El gerente general de “Industrias Campesinas Ltda.” solicita al área contable un informe que permita conocer la composición detallada de activos, pasivos y patrimonio al cierre del ejercicio fiscal, según el marco contable internacional NIIF.",
+      "pregunta": "¿Cuál es la finalidad principal del estado de situación financiera?",
+      "opciones": [
+        "Calcular el margen bruto",
+        "Estimar los ingresos futuros",
+        "Mostrar la situación financiera en una fecha específica",
+        "Presentar los gastos administrativos"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C13",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante la preparación de los estados financieros anuales, el contador debe clasificar la cuenta de inventarios, que representa bienes disponibles para la venta.",
+      "pregunta": "¿En qué sección del estado de situación financiera se debe ubicar esta cuenta conforme a NIIF?",
+      "opciones": [
+        "Activo corriente",
+        "Gasto operacional",
+        "Ingreso diferido",
+        "Pasivo corriente"
+      ],
+      "correcta": "A",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C14",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Al realizar un análisis comparativo entre dos ejercicios fiscales consecutivos, el área contable de “Tecnologías Andinas S.A.” busca identificar los cambios en la estructura del capital, incluyendo nuevas aportaciones de socios y distribución de utilidades.",
+      "pregunta": "¿Qué estado financiero deben revisar para este análisis?",
+      "opciones": [
+        "Estado de flujo de efectivo",
+        "Estado de cambios en el patrimonio",
+        "Estado de resultados",
+        "Estado de situación financiera"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "C15",
+      "isla": "contabilidad",
+      "personaje": "",
+      "zona": "",
+      "situacion": "La empresa \"Agrocomercial del Valle S.A.S.\" registra compras a crédito con sus proveedores, cuyas facturas deben ser canceladas en un plazo de 30 días, bajo el marco NIIF.",
+      "pregunta": "¿En qué categoría contable deben ubicarse estas obligaciones en el estado de situación financiera?",
+      "opciones": [
+        "Ingresos diferidos",
+        "Pasivos corrientes",
+        "Activos no corrientes",
+        "Gastos financieros"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K01",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "La empresa “EcoBambú S.A.S.”, dedicada a la fabricación de muebles ecológicos, necesita calcular con precisión los recursos invertidos directamente en la elaboración de una línea de sillas artesanales, el jefe de planta solicita un informe donde se identifiquen únicamente aquellos elementos que hacen parte directa del producto terminado, excluyendo los indirectos.",
+      "pregunta": "¿Cuál de los siguientes conceptos corresponde a este tipo de costo?",
+      "opciones": [
+        "Mano de obra indirecta",
+        "Materiales directos",
+        "Costos fijos",
+        "Costos estimados"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K02",
+      "isla": "costos",
+      "personaje": "Jefa de Planta",
+      "zona": "Sala de Producción",
+      "situacion": "La compañía “Tecnopartes Industriales Ltda.” desarrolla productos metálicos a medida para clientes industriales, en una reunión de costos, se discute la implementación de un sistema contable que permita asignar los costos por cada lote o pedido, ya que la producción varía según especificaciones técnicas.",
+      "pregunta": "¿Qué sistema de costos es más adecuado para esta metodología de trabajo personalizado?",
+      "opciones": [
+        "Costeo por procesos",
+        "Costeo directo",
+        "Costeo por órdenes de producción",
+        "Costeo estándar"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "El costeo por órdenes de producción acumula los costos de cada pedido o lote, por eso se usa cuando se produce a la medida del cliente. Elegir el sistema correcto permite decisiones estratégicas más inteligentes.",
+      "tiempoLimite": 0,
+      "dinamica": "ruleta"
+    },
+    {
+      "id": "K03",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "“Alimentos Delicias del Campo S.A.” produce en masa jugos naturales embotellados, su proceso productivo es continuo, homogéneo y no personalizado, por lo que necesita un sistema de costos que facilite el cálculo de costos por etapas del proceso.",
+      "pregunta": "¿Qué tipo de sistema de costos es más apropiado en este caso?",
+      "opciones": [
+        "Costeo por órdenes",
+        "Costeo por procesos",
+        "Costeo variable",
+        "Costeo basado en actividades"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K04",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante la evaluación de viabilidad financiera en una empresa de calzado, el analista identifica ciertos costos que se mantienen constantes, sin importar si la producción sube o baja, como el arriendo de la bodega y los sueldos administrativos.",
+      "pregunta": "¿Cómo se clasifican estos costos que no dependen del volumen de producción?",
+      "opciones": [
+        "Costos variables",
+        "Costos indirectos",
+        "Costos fijos",
+        "Costos mixtos"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K05",
+      "isla": "costos",
+      "personaje": "Jefe de Bodega",
+      "zona": "Bodega de Materiales",
+      "situacion": "En la empresa “Lácteos Andinos S.A.S.” se realiza una revisión de los elementos que componen el costo de producción, durante el proceso se detecta un gasto en publicidad que fue erróneamente registrado como parte del costo.",
+      "pregunta": "¿Cuál de los siguientes elementos NO forma parte del costo de producción?",
+      "opciones": [
+        "Mano de obra directa",
+        "Materiales directos",
+        "Costos indirectos de fabricación",
+        "Publicidad y promoción"
+      ],
+      "correcta": "D",
+      "retroalimentacion": "La publicidad no hace parte del costo de producción porque corresponde a gastos de venta.",
+      "tiempoLimite": 0,
+      "dinamica": "recoleccion"
+    },
+    {
+      "id": "K06",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Una panadería escolar presenta un aumento significativo en su volumen de producción semanal, al hacer un seguimiento de los costos, se observa que ciertos rubros como harina, levadura y empaques aumentan proporcionalmente.",
+      "pregunta": "¿Qué tipo de costos son estos, que se incrementan en la medida que aumenta la producción?",
+      "opciones": [
+        "Costos fijos",
+        "Costos variables",
+        "Costos indirectos",
+        "Costos semifijos"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K07",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "La empresa “ElectroPartes del Sur S.A.S.” desea aplicar un sistema de costos que le permita asignar los costos indirectos de fabricación (como energía, mantenimiento o supervisión) en función de actividades reales, como horas de máquina utilizadas o cantidad de inspecciones.",
+      "pregunta": "¿Qué sistema contable permite esta asignación precisa mediante análisis de actividades?",
+      "opciones": [
+        "Costeo estándar",
+        "Costeo por órdenes",
+        "Costeo basado en actividades (ABC)",
+        "Costeo variable"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K08",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "“Industria Plástica Andina” está en un proceso de mejora continua y desea reducir los costos innecesarios detectados en la fabricación de envases, el equipo de costos recomienda un tipo de análisis que permita identificar ineficiencias y oportunidades de ahorro.",
+      "pregunta": "¿Qué tipo de análisis es el más apropiado para este fin?",
+      "opciones": [
+        "Análisis financiero",
+        "Análisis marginal",
+        "Análisis de costos",
+        "Análisis presupuestal"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K09",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En una empresa de confecciones, los operarios reciben un salario por cada prenda fabricada, este valor debe registrarse en la contabilidad como parte del costo del producto. Según su relación directa con la fabricación.",
+      "pregunta": "¿Cómo se clasifica este pago?",
+      "opciones": [
+        "Mano de obra indirecta",
+        "Mano de obra directa",
+        "Gasto de administración",
+        "Gasto financiero"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K10",
+      "isla": "costos",
+      "personaje": "Analista de Costos",
+      "zona": "Laboratorio Financiero",
+      "situacion": "Una empresa agrícola produce jugos naturales y desea calcular el costo por unidad producida, en el último mes incurrió en costos por $60 millones y produjo 12.000 botellas.",
+      "pregunta": "¿Qué fórmula básica debe aplicar para determinar el costo unitario de producción?",
+      "opciones": [
+        "Costos totales / Unidades producidas",
+        "Costos fijos / Ventas totales",
+        "Costos variables / Unidades vendidas",
+        "Ingresos - Costos variables"
+      ],
+      "correcta": "A",
+      "retroalimentacion": "Costo unitario = Costos totales / Unidades producidas = $60.000.000 / 12.000 botellas = $5.000 por botella.",
+      "tiempoLimite": 75,
+      "dinamica": "lluvia"
+    },
+    {
+      "id": "K11",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "La empresa “Embotelladora La Cumbre” fabrica dos tipos de bebidas: energéticas y deportivas, desea saber cuál de ellas aporta mayor rentabilidad por unidad vendida para orientar sus decisiones de producción.",
+      "pregunta": "¿Qué herramienta de análisis permite determinar cuál línea de productos es más rentable?",
+      "opciones": [
+        "Análisis de punto de equilibrio",
+        "Análisis marginal",
+        "Análisis costo-volumen-utilidad",
+        "Presupuesto operativo"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K12",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "La empresa “Muebles del Café S.A.S.” aplica un sistema contable que le permite comparar los costos reales con los planificados, para evaluar desviaciones y tomar acciones correctivas.",
+      "pregunta": "¿Cuál es el sistema de costos que permite este control y evaluación del desempeño productivo?",
+      "opciones": [
+        "Costeo por procesos",
+        "Costeo por órdenes",
+        "Costeo estándar",
+        "Costeo directo"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K13",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Con el aumento del salario mínimo, la empresa “Fábrica de Uniformes Escolares S.A.S.” evalúa cómo se verán afectados sus costos. identifica que el mayor impacto se da en los sueldos del personal de planta.",
+      "pregunta": "¿Cuál componente del costo de producción se ve principalmente afectado por este cambio?",
+      "opciones": [
+        "Costos indirectos de fabricación",
+        "Mano de obra directa",
+        "Gastos financieros",
+        "Materiales indirectos"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K14",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una feria académica, estudiantes presentan un análisis en el que determinan cuántas unidades deben vender para cubrir todos sus costos y no generar pérdida, este punto indica el nivel mínimo de ventas necesarias para evitar pérdidas.",
+      "pregunta": "¿Qué concepto representa esta situación?",
+      "opciones": [
+        "Margen de utilidad",
+        "Rentabilidad neta",
+        "Punto de equilibrio",
+        "Nivel de ventas proyectadas"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "K15",
+      "isla": "costos",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Una consultora asesora a dos empresas manufactureras que utilizan métodos diferentes de asignación de costos: una por órdenes de producción y la otra por procesos, al evaluar sus informes, se resalta la importancia de haber elegido correctamente el sistema de costos según el tipo de producción.",
+      "pregunta": "¿Cuál es el principal beneficio de seleccionar el sistema adecuado?",
+      "opciones": [
+        "Estimar los impuestos anuales",
+        "Facilitar el acceso a créditos",
+        "Mejorar la calidad del producto",
+        "Tomar decisiones estratégicas informadas"
+      ],
+      "correcta": "D",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T01",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una jornada académica en la que se simula la constitución de una microempresa, los estudiantes deben identificar el impuesto nacional que toda persona natural o jurídica debe pagar sobre las utilidades que obtiene por su actividad económica, este tributo financia parte importante del gasto público nacional.",
+      "pregunta": "¿Cuál es este impuesto?",
+      "opciones": [
+        "Impuesto sobre el patrimonio",
+        "Impuesto de industria y comercio",
+        "Impuesto de renta",
+        "Impuesto predial"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T02",
+      "isla": "tributaria",
+      "personaje": "Laura",
+      "zona": "Plaza Nacional",
+      "situacion": "Laura, una diseñadora gráfica independiente, ha comenzado a emitir facturas electrónicas por sus servicios, en cada factura debe aplicar un porcentaje adicional que luego debe ser entregado al Estado. Este impuesto recae sobre el consumo de bienes y servicios, y su responsabilidad es de tipo indirecto.",
+      "pregunta": "¿Qué tributo se aplica en este caso?",
+      "opciones": [
+        "Impuesto al consumo",
+        "Impuesto de renta",
+        "Impuesto sobre las ventas (IVA)",
+        "Retención en la fuente"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "El IVA es un impuesto indirecto sobre el consumo que el responsable recauda para el Estado.",
+      "tiempoLimite": 0,
+      "dinamica": "punteria"
+    },
+    {
+      "id": "T03",
+      "isla": "tributaria",
+      "personaje": "Comerciante de Fusagasugá",
+      "zona": "Municipio Comercial",
+      "situacion": "Una empresa comercial ubicada en el municipio de Fusagasugá realiza sus actividades en un local arrendado y vende productos al por menor, el contador debe incluir en su declaración el impuesto que grava esta actividad comercial específica y que se paga directamente al municipio.",
+      "pregunta": "¿Qué impuesto corresponde?",
+      "opciones": [
+        "Impuesto al valor agregado",
+        "Impuesto de industria y comercio (ICA)",
+        "Impuesto de renta",
+        "Retención por salarios"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "El impuesto de industria y comercio (ICA) es municipal y grava las actividades comerciales, industriales y de servicios realizadas en el municipio. Los municipios financian servicios locales mediante impuestos territoriales.",
+      "tiempoLimite": 0,
+      "dinamica": "empujar"
+    },
+    {
+      "id": "T04",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En una clase de impuestos nacionales y régimen especial, se presenta el caso de una finca ubicada en zona rural, donde se crían cerdos para la venta local, el dueño debe pagar un impuesto anual al municipio por la propiedad del terreno.",
+      "pregunta": "¿Cuál es el nombre de este tributo?",
+      "opciones": [
+        "Impuesto predial",
+        "Impuesto al patrimonio",
+        "Contribución parafiscal",
+        "Impuesto de renta"
+      ],
+      "correcta": "A",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T05",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante un ejercicio académico, se analiza una sanción impuesta a una empresa por declarar tardíamente el IVA, el grupo debe identificar qué entidad estatal es la encargada de vigilar, controlar y sancionar a nivel nacional el cumplimiento de las obligaciones tributarias.",
+      "pregunta": "¿Cuál es esta entidad?",
+      "opciones": [
+        "Contraloría General de la República",
+        "Cámara de Comercio",
+        "DIAN (Dirección de Impuestos y Aduanas Nacionales)",
+        "Superintendencia de Industria y Comercio"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T06",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Sebastián es dueño de una tienda de bebidas en el departamento de Cundinamarca, en una revisión contable, se le informa que debe pagar un impuesto específico por vender bebidas alcohólicas, el cual es regulado por el departamento.",
+      "pregunta": "¿Qué tipo de impuesto es este?",
+      "opciones": [
+        "Impuesto predial",
+        "Impuesto al consumo de licores",
+        "Impuesto de renta",
+        "Impuesto de timbre"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T07",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En una clase universitaria, el docente explica que en Colombia existen distintos niveles de tributación: nacional, departamental y municipal.",
+      "pregunta": "¿Cuál es una razón fundamental para esta distribución?",
+      "opciones": [
+        "Para fomentar la inversión extranjera",
+        "Para que cada territorio financie su gestión y servicios",
+        "Para evitar la evasión de impuestos",
+        "Para permitir competencia entre regiones"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T08",
+      "isla": "tributaria",
+      "personaje": "Funcionario de la DIAN",
+      "zona": "Centro DIAN",
+      "situacion": "Al constituir una empresa formalmente, los fundadores deben registrarla ante la entidad nacional encargada de asignar un número único de identificación tributaria, este registro es obligatorio para realizar actividades económicas legales.",
+      "pregunta": "¿Cómo se llama este proceso?",
+      "opciones": [
+        "Registro de Cámara de Comercio",
+        "Solicitud del RUT (Registro Único Tributario)",
+        "Inscripción ante el DANE",
+        "Solicitud del certificado de existencia y representación"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "El RUT, administrado por la DIAN, identifica a quienes realizan actividades económicas y les asigna el NIT. Sin RUT no puedes operar legalmente en Colombia.",
+      "tiempoLimite": 0,
+      "dinamica": "vasos"
+    },
+    {
+      "id": "T09",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En una feria contable, los estudiantes deben analizar los principios del derecho tributario, se les presenta el caso de una empresa sancionada por no declarar a tiempo, el grupo debe identificar cuál principio se vulneró al no cumplir con esta obligación dentro del plazo legal.",
+      "pregunta": "¿Cuál es este principio?",
+      "opciones": [
+        "Principio de justicia tributaria",
+        "Principio de cumplimiento",
+        "Principio de territorialidad",
+        "Principio de neutralidad"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T10",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una clase práctica, se presenta un calendario con fechas clave para declarar impuestos, como el IVA y la renta, los estudiantes deben identificar la fuente oficial utilizada por las empresas y ciudadanos para conocer estos plazos tributarios.",
+      "pregunta": "¿Cuál es este instrumento?",
+      "opciones": [
+        "Calendario de la Cámara de Comercio",
+        "Agenda del Ministerio de Hacienda",
+        "Calendario tributario de la DIAN",
+        "Informe de la Superintendencia Financiera"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T11",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Una pyme en expansión ha comenzado a realizar retenciones por concepto de salarios a sus empleados, como parte del proceso contable, deben reportar al Estado estas retenciones.",
+      "pregunta": "¿Qué tipo de obligación tributaria están cumpliendo al hacer esto?",
+      "opciones": [
+        "Retención por contratos civiles",
+        "Retención en la fuente",
+        "Contribuciones parafiscales",
+        "Anticipos por impuesto de renta"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T12",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Mariana quiere abrir una tienda virtual y está considerando el régimen tributario que mejor se adapte a su situación como persona natural, decide optar por un régimen que simplifique sus obligaciones fiscales, con requisitos más básicos y menor carga administrativa.",
+      "pregunta": "¿Cuál es el objetivo de acogerse al régimen simplificado?",
+      "opciones": [
+        "Evitar el control fiscal",
+        "Reducir la carga tributaria y facilitar el cumplimiento",
+        "Acceder a beneficios cambiarios",
+        "Eximirse del IVA permanentemente"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T13",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una práctica interdisciplinaria, se analiza el caso de una empresa con operaciones en varios municipios, dado que sus ingresos se generan en distintas sedes, debe declarar el impuesto correspondiente a cada localidad.",
+      "pregunta": "¿Qué impuesto justifica esta obligación múltiple?",
+      "opciones": [
+        "Impuesto al patrimonio",
+        "Impuesto de industria y comercio (ICA)",
+        "Impuesto predial",
+        "Impuesto al valor agregado"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T14",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En un debate universitario sobre justicia tributaria, se discute el principio que sustenta que los contribuyentes deben pagar impuestos conforme a su capacidad económica, este principio busca fomentar la equidad social.",
+      "pregunta": "¿Cuál es el nombre correcto de este principio?",
+      "opciones": [
+        "Principio de eficiencia",
+        "Principio de legalidad",
+        "Principio de justicia tributaria",
+        "Principio de neutralidad"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "T15",
+      "isla": "tributaria",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante un taller normativo, los estudiantes deben consultar el documento legal que recopila todas las disposiciones relacionadas con tributos en Colombia, incluyendo los procedimientos, sanciones y beneficios.",
+      "pregunta": "¿Cuál es el cuerpo normativo que regula el sistema tributario colombiano?",
+      "opciones": [
+        "Código Sustantivo del Trabajo",
+        "Estatuto Tributario",
+        "Código de Comercio",
+        "Ley General de Presupuesto"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I01",
+      "isla": "integracion",
+      "personaje": "Analista Financiera",
+      "zona": "Torre Financiera",
+      "situacion": "En el marco de un ejercicio práctico de análisis financiero, los estudiantes reciben los estados financieros preliminares de la empresa “Industrias Biofuturo S.A.S.” correspondientes al cierre del ejercicio 2024. Se informa que la compañía posee activos totales por $250.000.000 y pasivos por $160.000.000. El patrimonio registrado al inicio del periodo era de $80.000.000. Como parte de la simulación, se solicita a los estudiantes calcular el patrimonio final de la empresa e interpretar si se presentó una variación significativa, lo cual es fundamental para evaluar la evolución del valor económico de la organización.",
+      "pregunta": "¿Cuál es el valor del patrimonio final y cuál es la interpretación adecuada del cambio observado?",
+      "opciones": [
+        "$80.000.000 sin variación",
+        "$90.000.000 con aumento de $10.000.000",
+        "$110.000.000 con aumento de $30.000.000",
+        "$70.000.000 con disminución de $10.000.000"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "Patrimonio final = Activos − Pasivos = $250.000.000 − $160.000.000 = $90.000.000; frente a los $80.000.000 iniciales, aumentó $10.000.000. El patrimonio refleja el valor residual de la empresa después de sus obligaciones.",
+      "tiempoLimite": 0,
+      "dinamica": "memoria"
+    },
+    {
+      "id": "I02",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En una simulación contable aplicada a la empresa de servicios “Soluciones Digitales Ltda.”, los estudiantes reciben un estado de resultados que reporta ingresos operacionales por $320.000.000, costos de ventas por $190.000.000 y gastos operacionales por $70.000.000, el propósito de la actividad es que los estudiantes calculen la utilidad neta antes de impuestos y realicen un análisis sobre la eficiencia en la generación de excedentes. Este tipo de evaluación permite reflexionar sobre el manejo del gasto y la capacidad de rentabilidad en el mercado actual.",
+      "pregunta": "¿Cuál es la utilidad neta antes de impuestos obtenida por la empresa?",
+      "opciones": [
+        "$60.000.000",
+        "$70.000.000",
+        "$130.000.000",
+        "$180.000.000"
+      ],
+      "correcta": "A",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I03",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una actividad de aula en la que se simula la contabilidad de una empresa del sector textil denominada “Confecciones Andinas S.A.S.”, los estudiantes deben determinar el costo total de producción del mes de abril. La empresa reporta que incurrió en materiales directos por $40.000.000, mano de obra directa por $25.000.000 y costos indirectos de fabricación por $15.000.000, el objetivo de este ejercicio es que los participantes comprendan cómo se integran los elementos del costo de producción y cómo este cálculo influye en la estrategia de precios y en la sostenibilidad financiera.",
+      "pregunta": "¿Cuál es el costo total de producción que debe ser registrado en la contabilidad de la empresa?",
+      "opciones": [
+        "$70.000.000",
+        "$80.000.000",
+        "$65.000.000",
+        "$55.000.000"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I04",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En el contexto de una clase sobre sistemas de costos, se presenta un caso aplicado de la panadería escolar “Dulce Saber”, esta microempresa produce 10.000 unidades mensuales. El costo variable por unidad es de $2.000, y los costos fijos del periodo son de $20.000.000; el equipo estudiantil debe calcular el costo total del mes y el costo unitario de producción, elementos claves para definir un precio competitivo y garantizar la rentabilidad operativa del negocio.",
+      "pregunta": "¿Cuál es el costo total de producción del mes y cuál es el costo unitario correspondiente por producto?",
+      "opciones": [
+        "$20.000.000 y $2.000",
+        "$40.000.000 y $4.000",
+        "$30.000.000 y $3.000",
+        "$50.000.000 y $5.000"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I05",
+      "isla": "integracion",
+      "personaje": "Asesor Tributario",
+      "zona": "Oficina Tributaria",
+      "situacion": "Como parte de una práctica sobre cálculo de tributos, los estudiantes analizan los resultados financieros de la empresa “InnovaTec S.A.S.”, la organización reporta una utilidad gravable de $90.000.000, teniendo en cuenta que la tarifa del impuesto sobre la renta para personas jurídicas en Colombia es del 35%, se solicita a los estudiantes calcular el monto que debe pagar la empresa por este concepto, así como reflexionar sobre cómo esta carga fiscal afecta su liquidez y su capacidad de reinversión.",
+      "pregunta": "¿Cuál es el valor del impuesto sobre la renta a pagar por la empresa para este periodo?",
+      "opciones": [
+        "$31.500.000",
+        "$35.000.000",
+        "$25.000.000",
+        "$45.000.000"
+      ],
+      "correcta": "A",
+      "retroalimentacion": "Impuesto = Utilidad gravable × Tarifa = $90.000.000 × 35 % = $31.500.000. El incumplimiento fiscal genera riesgos financieros y legales.",
+      "tiempoLimite": 0,
+      "dinamica": "laberinto"
+    },
+    {
+      "id": "I06",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una clase de costos comparativos, se presenta a los estudiantes el caso de la empresa “Multilineas S.A.S.”, que fabrica dos productos: A y B. El costo total de producción del mes fue de $120.000.000. Se destinaron $70.000.000 a la línea A, de la cual se fabricaron 3.500 unidades, y $50.000.000 a la línea B, con una producción de 2.000 unidades, a partir de estos datos, los estudiantes deben calcular el costo unitario de cada producto y analizar cómo esta información puede influir en decisiones comerciales como el diseño de estrategias de precios o la priorización de líneas más rentables.",
+      "pregunta": "¿Cuál es el costo unitario de los productos A y B respectivamente?",
+      "opciones": [
+        "A: $20.000 y B: $25.000",
+        "A: $25.000 y B: $30.000",
+        "A: $22.000 y B: $20.000",
+        "A: $30.000 y B: $15.000"
+      ],
+      "correcta": "A",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I07",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En el marco de un ejercicio financiero de diagnóstico de liquidez, los estudiantes reciben información de la empresa “Distribuciones Gama S.A.S.”, esta reporta los siguientes activos corrientes: inventarios $45.000.000, cuentas por cobrar $30.000.000 y efectivo $25.000.000. A su vez, sus pasivos corrientes suman $60.000.000. Se requiere calcular el índice de liquidez corriente, considerado una medida crítica para la solvencia a corto plazo, especialmente en contextos económicos inestables.",
+      "pregunta": "¿Cuál es el valor del índice de liquidez corriente y qué representa?",
+      "opciones": [
+        "1.6",
+        "1.2",
+        "0.9",
+        "2.0"
+      ],
+      "correcta": "A",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I08",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una simulación de venta de productos agrícolas en una feria universitaria, la empresa ficticia “AgroVerde” comercializa productos por un valor total de $100.000.000 en el trimestre, en cumplimiento con la normativa colombiana, debe aplicar un 19% de impuesto al valor agregado (IVA) sobre sus ventas. Se solicita a los estudiantes calcular el valor del IVA generado y el ingreso bruto facturado a los clientes. Este ejercicio permite analizar el impacto de los impuestos indirectos en los flujos de caja de las empresas.",
+      "pregunta": "¿Cuál es el valor del IVA generado y el ingreso total facturado por la empresa?",
+      "opciones": [
+        "$17.000.000 y $117.000.000",
+        "$19.000.000 y $119.000.000",
+        "$16.000.000 y $116.000.000",
+        "$20.000.000 y $120.000.000"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I09",
+      "isla": "integracion",
+      "personaje": "Gerente General",
+      "zona": "Centro de Decisiones",
+      "situacion": "En un caso aplicado de análisis de rentabilidad, la empresa “EcoProductos SAS” proyecta vender un producto a $7.000 por unidad, los costos variables por unidad son de $3.000 y los costos fijos mensuales suman $40.000.000, los estudiantes deben calcular el punto de equilibrio en unidades, es decir, la cantidad mínima que se debe vender para cubrir los costos totales y evitar pérdidas, siendo este un elemento esencial en decisiones de inversión y planificación estratégica.",
+      "pregunta": "¿Cuál es el punto de equilibrio en unidades de producción y venta?",
+      "opciones": [
+        "8.000",
+        "10.000",
+        "5.000",
+        "6.000"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "Punto de equilibrio = Costos fijos / (Precio − Costo variable unitario) = $40.000.000 / ($7.000 − $3.000) = 10.000 unidades. Las decisiones empresariales dependen de información contable confiable.",
+      "tiempoLimite": 0,
+      "dinamica": "topos"
+    },
+    {
+      "id": "I10",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "La empresa “Papelería Escolar S.A.S.” practicó durante el mes de abril retenciones en la fuente por un total de $10.000.000. Sin embargo, no realizó el pago dentro del plazo establecido por la DIAN según el calendario tributario nacional, en una clase de fiscalización tributaria, se analiza esta situación para determinar la consecuencia legal e identificar la norma que rige este tipo de sanciones. Este caso permite reflexionar sobre el cumplimiento fiscal como elemento de responsabilidad empresarial.",
+      "pregunta": "¿Cuál es la consecuencia inmediata por el incumplimiento en la consignación de estas retenciones?",
+      "opciones": [
+        "Cancelación del RUT",
+        "Multa por extemporaneidad",
+        "Cierre temporal del establecimiento",
+        "Reporte en centrales de riesgo"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I11",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante un ejercicio de simulación financiera en clase, los estudiantes analizan el flujo de caja del primer semestre de la empresa “Innovación Natural S.A.S.”, según el informe contable, la compañía ha generado un flujo de efectivo positivo por actividades operacionales de $75.000.000, en paralelo, se realizaron inversiones en maquinaria por valor de $30.000.000 y se recibieron préstamos bancarios por $20.000.000. El objetivo de la actividad es calcular el flujo de caja final del periodo y reflexionar sobre la salud financiera de la empresa a través de este indicador clave.",
+      "pregunta": "¿Cuál es el valor del flujo de caja final y qué lectura financiera puede hacerse de este resultado?",
+      "opciones": [
+        "$125.000.000",
+        "$75.000.000",
+        "$65.000.000",
+        "$55.000.000"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I12",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En un escenario práctico sobre fijación de precios, la empresa “Artesanías del Valle” requiere definir el precio mínimo de venta de su producto principal, cada unidad tiene un costo total de producción de $40.000 y el empresario desea obtener una utilidad del 25% sobre el costo para cubrir gastos financieros y generar excedentes, los estudiantes deben calcular el precio de venta adecuado que permita alcanzar este margen de rentabilidad, teniendo en cuenta la fórmula del margen sobre costo.",
+      "pregunta": "¿Cuál debe ser el precio mínimo de venta por unidad para lograr la utilidad deseada del 25%?",
+      "opciones": [
+        "$45.000",
+        "$50.000",
+        "$60.000",
+        "$48.000"
+      ],
+      "correcta": "B",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I13",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una actividad de cierre contable, los estudiantes detectan que la empresa “Grupo Logístico Alfa” omitió registrar una obligación tributaria correspondiente a una retención en la fuente por $8.000.000, el docente les plantea la necesidad de identificar el principio contable vulnerado por esta omisión, considerando que el pasivo corresponde al periodo fiscal actual, aunque aún no se haya pagado. Esta situación permite reflexionar sobre la importancia del reconocimiento oportuno y completo de las obligaciones financieras.",
+      "pregunta": "¿Qué principio contable ha sido vulnerado por la omisión en el registro de esta obligación tributaria?",
+      "opciones": [
+        "Principio de entidad",
+        "Principio de uniformidad",
+        "Principio de devengo",
+        "Principio de revelación suficiente"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I14",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una feria universitaria de emprendimiento rural, se presenta el caso de una microempresa que produce 1.000 unidades mensuales de un producto agroecológico, los costos fijos mensuales ascienden a $10.000.000, y el costo variable unitario es de $5.000, el gerente desea obtener una utilidad mensual de $5.000.000. A partir de esta información, se solicita a los estudiantes determinar el precio de venta mínimo por unidad que le permita a la empresa alcanzar su meta de rentabilidad.",
+      "pregunta": "¿Cuál debe ser el precio mínimo de venta unitario que asegure la utilidad mensual proyectada?",
+      "opciones": [
+        "$15.000",
+        "$12.000",
+        "$10.000",
+        "$18.000"
+      ],
+      "correcta": "A",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I15",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En una práctica interdisciplinaria de análisis financiero, se evalúa la estructura de resultados de la empresa “Tecnologías del Mañana S.A.S.”, se reportan ingresos por $200.000.000, costos de ventas por $110.000.000, gastos administrativos por $30.000.000 y gastos de ventas por $20.000.000, se solicita a los estudiantes calcular el margen de utilidad operacional, interpretar su significado y explicar por qué este indicador es fundamental para la evaluación del desempeño de una empresa.",
+      "pregunta": "¿Cuál es el margen de utilidad operacional generado en este periodo?",
+      "opciones": [
+        "$90.000.000",
+        "$70.000.000",
+        "$60.000.000",
+        "$40.000.000"
+      ],
+      "correcta": "D",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I16",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante un taller académico de interpretación contable, los estudiantes analizan los estados financieros de la empresa ficticia “Verde Horizonte S.A.S.”, el docente les solicita identificar cuál de los principios contables asegura que la información financiera presentada por una organización se mantenga consistente en el tiempo, de modo que permita hacer comparaciones entre periodos y tomar decisiones fundamentadas. Este principio es clave para que usuarios internos y externos puedan confiar en la estabilidad de los criterios contables aplicados.",
+      "pregunta": "¿Cuál es el principio contable que se refiere a la consistencia en la aplicación de políticas y criterios contables a lo largo del tiempo?",
+      "opciones": [
+        "Principio de empresa en marcha",
+        "Principio de devengo",
+        "Principio de uniformidad",
+        "Principio de entidad económica"
+      ],
+      "correcta": "C",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I17",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "En una simulación de auditoría académica, se analizan los efectos del no reconocimiento oportuno de las provisiones por obligaciones laborales en una empresa, el docente plantea una reflexión sobre la importancia de registrar aquellas responsabilidades que, aunque no se hayan pagado aún, son esperadas y deben ser reconocidas para presentar una imagen fiel de la situación económica. Esta práctica se enmarca en uno de los conceptos fundamentales en contabilidad, especialmente para evitar subestimar los pasivos.",
+      "pregunta": "¿Cuál es el concepto contable que justifica la necesidad de registrar pasivos esperados, aunque aún no estén legalmente exigibles ni pagados?",
+      "opciones": [
+        "Prudencia",
+        "Revelación suficiente",
+        "Devengo",
+        "Provisión"
+      ],
+      "correcta": "D",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    },
+    {
+      "id": "I18",
+      "isla": "integracion",
+      "personaje": "",
+      "zona": "",
+      "situacion": "Durante una feria contable universitaria, los estudiantes participan en una mesa redonda sobre la clasificación de los tributos en Colombia, una de las conclusiones del grupo es que los impuestos pueden ser identificados de acuerdo con su forma de aplicación, como aquellos que afectan directamente la renta o patrimonio del contribuyente, y otros que se aplican de forma indirecta sobre el consumo. Esta clasificación permite comprender cómo diferentes tipos de impuestos inciden sobre las decisiones del consumidor y sobre la estructura empresarial.",
+      "pregunta": "¿Cómo se clasifican los tributos que afectan directamente el ingreso o el patrimonio de una persona o empresa?",
+      "opciones": [
+        "Impuestos indirectos",
+        "Impuestos proporcionales",
+        "Impuestos progresivos",
+        "Impuestos directos"
+      ],
+      "correcta": "D",
+      "retroalimentacion": "",
+      "tiempoLimite": 0,
+      "dinamica": "seleccion"
+    }
+  ]
+}

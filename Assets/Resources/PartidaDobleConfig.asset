@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f82250a758a0c7948b9ed91ed873d882, type: 3}
+  m_Name: PartidaDobleConfig
+  m_EditorClassIdentifier: Assembly-CSharp::PartidaDoble.PartidaDobleConfig
+  islas:
+  - {fileID: 11400000, guid: 522344916c6bbf74da2d82b1f9a6f23b, type: 2}
+  - {fileID: 11400000, guid: 6327500ffb76578498666504dd0934ed, type: 2}
+  - {fileID: 11400000, guid: 71ec85ca88decc24287f00ee0275a4ac, type: 2}
+  - {fileID: 11400000, guid: fd50cd91dc1243e44bcdaf5b81e20f71, type: 2}
+  - {fileID: 11400000, guid: 3e99ffa50f0e0804cbd431a78cb2ad2a, type: 2}
+  emoticonos:
+  - id: aprobado
+    nombre: Aprobado
+    costo: 100
+    icono: {fileID: -6317001741434436484, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: genial
+    nombre: Genial
+    costo: 150
+    icono: {fileID: -1292873242253825383, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: sorpresa
+    nombre: "\xA1Sorpresa!"
+    costo: 150
+    icono: {fileID: -9192716556911805874, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: pensativo
+    nombre: Pensativo
+    costo: 200
+    icono: {fileID: 4613037011619605085, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: enamorado
+    nombre: Encantado
+    costo: 250
+    icono: {fileID: 2762271012637446045, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: estudioso
+    nombre: Estudioso
+    costo: 300
+    icono: {fileID: -7580179339743281561, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  insignias:
+  - id: primer_paso
+    nombre: Primer paso
+    descripcion: Resolver correctamente el primer reto.
+    icono: {fileID: 1469570622115883410, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: contabilidad
+    nombre: Aprendiz NIIF
+    descripcion: Completar todos los retos de la isla de contabilidad.
+    icono: {fileID: 8194057614760116060, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: costos
+    nombre: Maestro de Costos
+    descripcion: Completar todos los retos de la isla de costos.
+    icono: {fileID: 6597935706493301419, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: tributaria
+    nombre: "Guardi\xE1n Tributario"
+    descripcion: Completar todos los retos de la isla de tributaria.
+    icono: {fileID: 1723971483555376853, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: integracion
+    nombre: "Maestro Contable del Archipi\xE9lago"
+    descripcion: "Completar todos los retos de la isla de integraci\xF3n."
+    icono: {fileID: -250994633290003599, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: sin_errores
+    nombre: Sin errores
+    descripcion: Completar una isla sin respuestas incorrectas.
+    icono: {fileID: 8592185285823531634, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: coleccionista
+    nombre: Coleccionista
+    descripcion: Adquirir todos los emoticonos de la tienda.
+    icono: {fileID: -3067380878237167497, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - id: recorrido_completo
+    nombre: Recorrido completo
+    descripcion: Alcanzar el 100 % de avance global.
+    icono: {fileID: -4354652953794911706, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  personajes:
+  - nombre: ContaBunny
+    retrato: {fileID: 5607408986276807649, guid: a85273b7162bec8459329b98805f69ba, type: 3}
+  - nombre: "Gu\xEDa del Puerto"
+    retrato: {fileID: -7921070585490658542, guid: 78f2ab352b1d1ef4da6b868e4f99a903, type: 3}
+  - nombre: Aviso del Mercado
+    retrato: {fileID: -7880452651505255219, guid: feb56d8ed6bef6940b36cab6b6248508, type: 3}
+  - nombre: CostBot 3000
+    retrato: {fileID: -1727002421489623484, guid: 83e523ef3e139e2449dee6b7b146388e, type: 3}
+  - nombre: TributaMentor
+    retrato: {fileID: -7921070585490658542, guid: 78f2ab352b1d1ef4da6b868e4f99a903, type: 3}
+  - nombre: Master Contable Supremo
+    retrato: {fileID: -3808265824671649824, guid: f29f07079ed1afb499550aa6a20f9dd2, type: 3}
+  - nombre: Gerente de Eco Andes
+    retrato: {fileID: -2752047627985950929, guid: aa24da594b00bf8419dd797f8ec89094, type: 3}
+  - nombre: Encargada de Bodega
+    retrato: {fileID: -7921070585490658542, guid: 78f2ab352b1d1ef4da6b868e4f99a903, type: 3}
+  - nombre: Cajero del Mercado
+    retrato: {fileID: -4691443368715545748, guid: 9275043497ae10147a428ec12280855e, type: 3}
+  - nombre: Jefe de Bodega
+    retrato: {fileID: -4691443368715545748, guid: 9275043497ae10147a428ec12280855e, type: 3}
+  - nombre: Jefa de Planta
+    retrato: {fileID: -7921070585490658542, guid: 78f2ab352b1d1ef4da6b868e4f99a903, type: 3}
+  - nombre: Analista de Costos
+    retrato: {fileID: -3808265824671649824, guid: f29f07079ed1afb499550aa6a20f9dd2, type: 3}
+  - nombre: Laura
+    retrato: {fileID: -7921070585490658542, guid: 78f2ab352b1d1ef4da6b868e4f99a903, type: 3}
+  - nombre: "Comerciante de Fusagasug\xE1"
+    retrato: {fileID: -4691443368715545748, guid: 9275043497ae10147a428ec12280855e, type: 3}
+  - nombre: Funcionario de la DIAN
+    retrato: {fileID: -1727002421489623484, guid: 83e523ef3e139e2449dee6b7b146388e, type: 3}
+  - nombre: Analista Financiera
+    retrato: {fileID: -7921070585490658542, guid: 78f2ab352b1d1ef4da6b868e4f99a903, type: 3}
+  - nombre: Gerente General
+    retrato: {fileID: -2752047627985950929, guid: aa24da594b00bf8419dd797f8ec89094, type: 3}
+  - nombre: Asesor Tributario
+    retrato: {fileID: -3808265824671649824, guid: f29f07079ed1afb499550aa6a20f9dd2, type: 3}
+  retratoPorDefecto: {fileID: -2752047627985950929, guid: aa24da594b00bf8419dd797f8ec89094, type: 3}
+  archivoRetos: retos.json
+  archivoTutorial: tutorial.txt
+  escenaJuego: Main
+  escenaMenu: MainMenu

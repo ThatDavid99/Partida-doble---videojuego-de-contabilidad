@@ -1,0 +1,2 @@
+Jefa de Planta: Este es el Selector de Sistemas de Costeo. El pedido de Tecnopartes no arranca hasta que elijamos el sistema adecuado.
+Jefa de Planta: Voy a encenderlo. Gira rápido y cambia de velocidad… ¡detenlo justo en el color correcto!

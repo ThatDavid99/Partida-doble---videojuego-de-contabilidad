@@ -260,7 +260,12 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      fruit-n-berries-items_0: -3726444347972758462
+      fruit-n-berries-items_1: 79940327233902711
+      fruit-n-berries-items_2: -4472909440349568786
+      fruit-n-berries-items_3: 4673226825372972360
+      fruit-n-berries-items_4: -831609932550808521
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

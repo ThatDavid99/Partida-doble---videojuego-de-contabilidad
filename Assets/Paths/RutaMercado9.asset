@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1fe25ee914e86e439c63903a0d1c17f, type: 3}
+  m_Name: RutaMercado9
+  m_EditorClassIdentifier: Assembly-CSharp::WaypointPath
+  points:
+  - position: {x: 100.6, y: 20.6}
+    waitTime: 0
+  - position: {x: 105, y: 22.9}
+    waitTime: 0
+  - position: {x: 107.6, y: 28.8}
+    waitTime: 0
+  - position: {x: 112, y: 26.6}
+    waitTime: 0
+  - position: {x: 110.9, y: 20.38}
+    waitTime: 0
+  - position: {x: 103.1, y: 22.5}
+    waitTime: 0
+  - position: {x: 98.1, y: 20.6}
+    waitTime: 0
+  - position: {x: 95.8, y: 22.9}
+    waitTime: 0
+  loop: 1
+  pingPong: 0

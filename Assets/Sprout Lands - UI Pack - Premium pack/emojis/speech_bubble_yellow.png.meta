@@ -79,7 +79,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -93,7 +93,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -117,7 +117,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -484,7 +484,22 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      speech_bubble_yellow_0: 5878276147107022512
+      speech_bubble_yellow_1: -178409361238315097
+      speech_bubble_yellow_10: 5365788025314614776
+      speech_bubble_yellow_11: 6611165304600812137
+      speech_bubble_yellow_12: -7186351220838107498
+      speech_bubble_yellow_13: -3997997980488632644
+      speech_bubble_yellow_14: 6435558028883755429
+      speech_bubble_yellow_2: -3344490387449330847
+      speech_bubble_yellow_3: 3402833357789251787
+      speech_bubble_yellow_4: 4719249605853180634
+      speech_bubble_yellow_5: -3133443897791509286
+      speech_bubble_yellow_6: 771069264325682206
+      speech_bubble_yellow_7: -2928333743766768738
+      speech_bubble_yellow_8: 6519532787184808475
+      speech_bubble_yellow_9: -3757197502742708968
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

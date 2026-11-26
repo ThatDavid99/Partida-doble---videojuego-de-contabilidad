@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Triangle small Mouse icon 1_0: 6917739656271059289
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

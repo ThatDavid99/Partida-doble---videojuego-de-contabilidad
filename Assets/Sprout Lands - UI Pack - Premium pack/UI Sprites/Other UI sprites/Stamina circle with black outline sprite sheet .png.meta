@@ -145,7 +145,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -159,7 +159,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -183,7 +183,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -1034,7 +1034,44 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Stamina circle with black outline sprite sheet _0: 3285985784387518419
+      Stamina circle with black outline sprite sheet _1: 6031550419086800390
+      Stamina circle with black outline sprite sheet _10: -9013803922460573610
+      Stamina circle with black outline sprite sheet _11: -4313238875161472893
+      Stamina circle with black outline sprite sheet _12: -8576853955722018745
+      Stamina circle with black outline sprite sheet _13: -6737078729704971989
+      Stamina circle with black outline sprite sheet _14: -2786128730068726163
+      Stamina circle with black outline sprite sheet _15: -6210939557596515378
+      Stamina circle with black outline sprite sheet _16: 5760352326050195994
+      Stamina circle with black outline sprite sheet _17: -1471226965197954366
+      Stamina circle with black outline sprite sheet _18: 9092257780236566043
+      Stamina circle with black outline sprite sheet _19: 264276019698741539
+      Stamina circle with black outline sprite sheet _2: 8659225911078682758
+      Stamina circle with black outline sprite sheet _20: -7593596264893887157
+      Stamina circle with black outline sprite sheet _21: -4824984139688787555
+      Stamina circle with black outline sprite sheet _22: -1224517476160988314
+      Stamina circle with black outline sprite sheet _23: 2603290979258770748
+      Stamina circle with black outline sprite sheet _24: -1911898662449693945
+      Stamina circle with black outline sprite sheet _25: 6783733236450573308
+      Stamina circle with black outline sprite sheet _26: 1679321405813444627
+      Stamina circle with black outline sprite sheet _27: -2485794567369864505
+      Stamina circle with black outline sprite sheet _28: -6167665658228928966
+      Stamina circle with black outline sprite sheet _29: -6540130331210374369
+      Stamina circle with black outline sprite sheet _3: 1099645640020676112
+      Stamina circle with black outline sprite sheet _30: -2884522779874241010
+      Stamina circle with black outline sprite sheet _31: -5117790008045065085
+      Stamina circle with black outline sprite sheet _32: -6835855321210820468
+      Stamina circle with black outline sprite sheet _33: 1481083435618265098
+      Stamina circle with black outline sprite sheet _34: -7872918964898710892
+      Stamina circle with black outline sprite sheet _35: -7590820378824880359
+      Stamina circle with black outline sprite sheet _36: 3871635895775969315
+      Stamina circle with black outline sprite sheet _4: 503440674022321766
+      Stamina circle with black outline sprite sheet _5: -6453747415363022664
+      Stamina circle with black outline sprite sheet _6: -415767383175582005
+      Stamina circle with black outline sprite sheet _7: 979504172372029818
+      Stamina circle with black outline sprite sheet _8: 8986610667267728745
+      Stamina circle with black outline sprite sheet _9: 541979085710377218
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

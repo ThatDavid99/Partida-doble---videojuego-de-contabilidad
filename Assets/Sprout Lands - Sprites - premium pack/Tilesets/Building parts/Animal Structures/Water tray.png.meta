@@ -160,7 +160,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Water tray_0: -4081154064787909112
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

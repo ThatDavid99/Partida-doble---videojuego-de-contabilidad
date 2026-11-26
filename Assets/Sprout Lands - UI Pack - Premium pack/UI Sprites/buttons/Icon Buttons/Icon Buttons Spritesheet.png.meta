@@ -304,7 +304,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -318,7 +318,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -342,7 +342,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -2359,7 +2359,97 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Icon Buttons Spritesheet_0: 997582155188255485
+      Icon Buttons Spritesheet_1: -705346175358828192
+      Icon Buttons Spritesheet_10: -5469315249913436166
+      Icon Buttons Spritesheet_11: -733993300288784609
+      Icon Buttons Spritesheet_12: 2061219703168662643
+      Icon Buttons Spritesheet_13: -378859093475589436
+      Icon Buttons Spritesheet_14: 6033127676469473819
+      Icon Buttons Spritesheet_15: -5120602650828724052
+      Icon Buttons Spritesheet_16: 3339293238545874720
+      Icon Buttons Spritesheet_17: 3018955324649104311
+      Icon Buttons Spritesheet_18: -1127259255095625035
+      Icon Buttons Spritesheet_19: 1652121461208444883
+      Icon Buttons Spritesheet_2: 2413714893541995926
+      Icon Buttons Spritesheet_20: 9033090551055988591
+      Icon Buttons Spritesheet_21: -7992326207911804614
+      Icon Buttons Spritesheet_22: -793830168693582119
+      Icon Buttons Spritesheet_23: -6736242032804668227
+      Icon Buttons Spritesheet_24: 7525495488225210159
+      Icon Buttons Spritesheet_25: -8253642529508443687
+      Icon Buttons Spritesheet_26: 1423184151833520583
+      Icon Buttons Spritesheet_27: -839074037333422452
+      Icon Buttons Spritesheet_28: 4332910896969406332
+      Icon Buttons Spritesheet_29: -1027784581224020207
+      Icon Buttons Spritesheet_3: 4681596232928672779
+      Icon Buttons Spritesheet_30: -3772590384494591631
+      Icon Buttons Spritesheet_31: -4459306009110327877
+      Icon Buttons Spritesheet_32: 7954146308788984985
+      Icon Buttons Spritesheet_33: 6145910107842469626
+      Icon Buttons Spritesheet_34: 8496754575634435943
+      Icon Buttons Spritesheet_35: -7116450390934382785
+      Icon Buttons Spritesheet_36: 8102789976027219489
+      Icon Buttons Spritesheet_37: 5432641094868080812
+      Icon Buttons Spritesheet_38: 1186685553439558081
+      Icon Buttons Spritesheet_39: -8386518271620027973
+      Icon Buttons Spritesheet_4: 4523925437201190431
+      Icon Buttons Spritesheet_40: 8696517442656126294
+      Icon Buttons Spritesheet_41: -2914881593946847715
+      Icon Buttons Spritesheet_42: -987835828031055624
+      Icon Buttons Spritesheet_43: -5117306045948507910
+      Icon Buttons Spritesheet_44: -8977689355634572583
+      Icon Buttons Spritesheet_45: -5962963562720219417
+      Icon Buttons Spritesheet_46: 8372145574953327728
+      Icon Buttons Spritesheet_47: -7186402491340512326
+      Icon Buttons Spritesheet_48: 7516041409271779545
+      Icon Buttons Spritesheet_49: 757528310110139184
+      Icon Buttons Spritesheet_5: -6009515347297282752
+      Icon Buttons Spritesheet_50: 2573340380182628254
+      Icon Buttons Spritesheet_51: 3534843577616182105
+      Icon Buttons Spritesheet_52: 5238972155882329913
+      Icon Buttons Spritesheet_53: 2466980056495824011
+      Icon Buttons Spritesheet_54: 5112585567493699339
+      Icon Buttons Spritesheet_55: 6292157780944986686
+      Icon Buttons Spritesheet_56: 5996690851538281377
+      Icon Buttons Spritesheet_57: 5545206435559935520
+      Icon Buttons Spritesheet_58: 5318231952613068229
+      Icon Buttons Spritesheet_59: -5378648157486266345
+      Icon Buttons Spritesheet_6: -8911643555638156856
+      Icon Buttons Spritesheet_60: 2862715619586220478
+      Icon Buttons Spritesheet_61: 8243755336989194550
+      Icon Buttons Spritesheet_62: 114343618042254298
+      Icon Buttons Spritesheet_63: 546223731635763199
+      Icon Buttons Spritesheet_64: 1877563434827047168
+      Icon Buttons Spritesheet_65: 5206600886557049889
+      Icon Buttons Spritesheet_66: 9187610683907102059
+      Icon Buttons Spritesheet_67: -6112028206635022265
+      Icon Buttons Spritesheet_68: -2757118321546479782
+      Icon Buttons Spritesheet_69: -1041826510378262628
+      Icon Buttons Spritesheet_7: -6117291783374379563
+      Icon Buttons Spritesheet_70: 2390559187545056908
+      Icon Buttons Spritesheet_71: 8174947874258918961
+      Icon Buttons Spritesheet_72: 8421785765430804795
+      Icon Buttons Spritesheet_73: 5171189167931387450
+      Icon Buttons Spritesheet_74: -2922407289695505310
+      Icon Buttons Spritesheet_75: -2263671848167627022
+      Icon Buttons Spritesheet_76: 8834603273939528705
+      Icon Buttons Spritesheet_77: 4404123786179198885
+      Icon Buttons Spritesheet_78: 6769642039610402771
+      Icon Buttons Spritesheet_79: -2468431885166665456
+      Icon Buttons Spritesheet_8: -1015325284540777022
+      Icon Buttons Spritesheet_80: 4241928018911272189
+      Icon Buttons Spritesheet_81: 5235645014093907188
+      Icon Buttons Spritesheet_82: 6506615098937608724
+      Icon Buttons Spritesheet_83: -2443193752809334873
+      Icon Buttons Spritesheet_84: 1968309137001443139
+      Icon Buttons Spritesheet_85: 4909828057429048361
+      Icon Buttons Spritesheet_86: -471738492526971181
+      Icon Buttons Spritesheet_87: -2248256020066560826
+      Icon Buttons Spritesheet_88: 5285283000945947255
+      Icon Buttons Spritesheet_89: 8546933752225612739
+      Icon Buttons Spritesheet_9: -7072617920906760270
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

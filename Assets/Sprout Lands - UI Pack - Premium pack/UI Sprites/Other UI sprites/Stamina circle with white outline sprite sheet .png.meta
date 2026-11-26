@@ -145,7 +145,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -159,7 +159,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -183,7 +183,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -1034,7 +1034,44 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Stamina circle with white outline sprite sheet _0: -3158046947996927291
+      Stamina circle with white outline sprite sheet _1: -8053511982770023718
+      Stamina circle with white outline sprite sheet _10: -3718563085272911462
+      Stamina circle with white outline sprite sheet _11: -5796214474484311432
+      Stamina circle with white outline sprite sheet _12: 9054833520247396205
+      Stamina circle with white outline sprite sheet _13: -7219952756306178701
+      Stamina circle with white outline sprite sheet _14: -3200245177366288545
+      Stamina circle with white outline sprite sheet _15: 8830798662645219962
+      Stamina circle with white outline sprite sheet _16: -1980862023909605433
+      Stamina circle with white outline sprite sheet _17: 1860170273930503701
+      Stamina circle with white outline sprite sheet _18: 6451705772646441113
+      Stamina circle with white outline sprite sheet _19: 1463856982700196473
+      Stamina circle with white outline sprite sheet _2: 8932390952089075376
+      Stamina circle with white outline sprite sheet _20: -741342450276591377
+      Stamina circle with white outline sprite sheet _21: 8529909839855657273
+      Stamina circle with white outline sprite sheet _22: 7817648390653060798
+      Stamina circle with white outline sprite sheet _23: 2893687270441626737
+      Stamina circle with white outline sprite sheet _24: -5111629141708556693
+      Stamina circle with white outline sprite sheet _25: -4099705641299881471
+      Stamina circle with white outline sprite sheet _26: -8890827415571227092
+      Stamina circle with white outline sprite sheet _27: 5451688924730997319
+      Stamina circle with white outline sprite sheet _28: -3004575699075470710
+      Stamina circle with white outline sprite sheet _29: -9098744737489169226
+      Stamina circle with white outline sprite sheet _3: 2855127444766506592
+      Stamina circle with white outline sprite sheet _30: 5333378575129370911
+      Stamina circle with white outline sprite sheet _31: -6143671203186808427
+      Stamina circle with white outline sprite sheet _32: 2933330143601777670
+      Stamina circle with white outline sprite sheet _33: -3372470718815271613
+      Stamina circle with white outline sprite sheet _34: 5877771870814403145
+      Stamina circle with white outline sprite sheet _35: -447728352058739280
+      Stamina circle with white outline sprite sheet _36: -2072406980041335198
+      Stamina circle with white outline sprite sheet _4: -7053537354618575005
+      Stamina circle with white outline sprite sheet _5: 2957204357158722434
+      Stamina circle with white outline sprite sheet _6: 4017665509773199250
+      Stamina circle with white outline sprite sheet _7: -9078281893939009
+      Stamina circle with white outline sprite sheet _8: 9064249141074944766
+      Stamina circle with white outline sprite sheet _9: -5092368743705513236
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

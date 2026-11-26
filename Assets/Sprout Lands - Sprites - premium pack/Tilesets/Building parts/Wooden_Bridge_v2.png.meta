@@ -138,10 +138,10 @@ TextureImporter:
       name: Wooden_Bridge_v2_0
       rect:
         serializedVersion: 2
-        x: 2
-        y: 16
-        width: 29
-        height: 32
+        x: 0
+        y: 32
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -160,10 +160,10 @@ TextureImporter:
       name: Wooden_Bridge_v2_1
       rect:
         serializedVersion: 2
-        x: 36
-        y: 0
-        width: 23
-        height: 48
+        x: 16
+        y: 32
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -185,27 +185,97 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Wooden_Bridge_v2_2
+      name: Wooden_Bridge_v2_3
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 16
-        height: 15
+        x: 36
+        y: 2
+        width: 23
+        height: 46
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape:
-      - - {x: 0, y: -8}
-        - {x: 0, y: 8}
-        - {x: -4, y: 8}
-        - {x: -3, y: -8}
+      - - {x: -9.5, y: 23}
+        - {x: -11.5, y: 23}
+        - {x: -11.5, y: -21}
+        - {x: -8.5, y: -21}
+      - - {x: 8.5, y: -21}
+        - {x: 11.5, y: -21}
+        - {x: 11.5, y: 23}
+        - {x: 8.5, y: 23}
       tessellationDetail: 0
       bones: []
-      spriteID: 4cdb6476588b18bf0800000000000000
-      internalID: -323774815091114556
+      spriteID: 72e67f0da736b6943bf836aed1b3077e
+      internalID: -289346810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden_Bridge_v2_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86c55c15e0de737449fcbfe65b36bce1
+      internalID: 1016818919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden_Bridge_v2_5
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f9cb1be307624145a691435414d5ed9
+      internalID: 238908507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden_Bridge_v2_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d56d33d6ff810b741bc238a6ddea4082
+      internalID: -1968271378
       vertices: []
       indices: 
       edges: []
@@ -222,11 +292,21 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Wooden_Bridge_v2_0: -7119604946690376165
       Wooden_Bridge_v2_1: 7525835318357155829
+      Wooden_Bridge_v2_10: -1771262723
       Wooden_Bridge_v2_2: -323774815091114556
+      Wooden_Bridge_v2_3: -289346810
+      Wooden_Bridge_v2_4: 1016818919
+      Wooden_Bridge_v2_5: 238908507
+      Wooden_Bridge_v2_6: -284750592
+      Wooden_Bridge_v2_7: 2030758227
+      Wooden_Bridge_v2_8: -1968271378
+      Wooden_Bridge_v2_9: 106481113
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

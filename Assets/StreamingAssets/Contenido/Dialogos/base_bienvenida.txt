@@ -1,0 +1,7 @@
+# Diálogo de la isla base (primera llegada). Formato: Personaje: texto
+ContaBunny: ¡Por fin en casa! Este pequeño puerto es el punto de partida de mi viaje por el archipiélago.
+Guía del Puerto: ¡Hola, ContaBunny! Qué bueno verte. Las islas vecinas necesitan a alguien que sepa de contabilidad.
+Guía del Puerto: Son cuatro: el Mercado Contable, la Fábrica de los Costos, el Reino Tributario y la Isla del Gran Desafío Empresarial.
+Guía del Puerto: En cada una, sus habitantes te propondrán tres retos. Si aciertas, ganas puntos; si te equivocas, te diré cuál era la respuesta y podrás intentarlo de nuevo.
+Guía del Puerto: Cuando completes todos los retos de una isla, se habilitará la siguiente. Usa el bote del muelle para navegar (tecla E).
+Guía del Puerto: Con tus puntos puedes comprar emoticonos en la tienda (T) y, al cumplir logros, ganarás insignias (I). ¡Buen viaje!

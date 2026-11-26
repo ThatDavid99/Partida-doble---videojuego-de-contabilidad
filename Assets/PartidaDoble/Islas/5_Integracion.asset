@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fb4e379de63e25438decd8cc246f087, type: 3}
+  m_Name: 5_Integracion
+  m_EditorClassIdentifier: Assembly-CSharp::PartidaDoble.IslandConfig
+  id: integracion
+  nombre: "Isla del Gran Desaf\xEDo Empresarial"
+  area: "Integraci\xF3n"
+  orden: 5
+  proposito: "Integrar los contenidos de las tres \xE1reas en situaciones que exigen
+    c\xE1lculo e interpretaci\xF3n."
+  retos:
+  - I01
+  - I09
+  - I05
+  dialogoBienvenida: integracion_bienvenida
+  dialogoCierre: integracion_cierre
+  insigniaId: integracion

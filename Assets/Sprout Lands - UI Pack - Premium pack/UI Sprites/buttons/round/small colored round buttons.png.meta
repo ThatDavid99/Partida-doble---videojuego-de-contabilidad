@@ -459,7 +459,21 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      small colored round buttons_0: 6592744720919293758
+      small colored round buttons_1: 2655751951498418432
+      small colored round buttons_10: 5578952583871901021
+      small colored round buttons_11: -9195356091901504800
+      small colored round buttons_12: -2814331276189960148
+      small colored round buttons_13: -4495046704439898251
+      small colored round buttons_2: 5124816710697242114
+      small colored round buttons_3: 6853540493280061305
+      small colored round buttons_4: 8019313342390289575
+      small colored round buttons_5: 8605362268666796909
+      small colored round buttons_6: -6505524770996288965
+      small colored round buttons_7: 3099969449012804629
+      small colored round buttons_8: 4892924892779592476
+      small colored round buttons_9: 6258307556387155936
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

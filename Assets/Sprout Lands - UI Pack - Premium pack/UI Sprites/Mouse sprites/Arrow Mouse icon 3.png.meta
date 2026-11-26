@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Arrow Mouse icon 3_0: -5308075964406106655
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

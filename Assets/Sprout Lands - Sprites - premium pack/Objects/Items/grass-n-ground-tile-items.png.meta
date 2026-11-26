@@ -285,7 +285,13 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      grass-n-ground-tile-items_0: 3447517084747901546
+      grass-n-ground-tile-items_1: -1435927604486105890
+      grass-n-ground-tile-items_2: 117085531943725786
+      grass-n-ground-tile-items_3: -5167930513420945270
+      grass-n-ground-tile-items_4: 4903259027388054251
+      grass-n-ground-tile-items_5: -2360495652696704295
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

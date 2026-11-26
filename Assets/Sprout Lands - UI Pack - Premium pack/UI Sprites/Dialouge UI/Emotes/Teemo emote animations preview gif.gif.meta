@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Teemo emote animations preview gif_0: 8640300727798998930
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

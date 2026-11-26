@@ -359,7 +359,17 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Thermometer_UI_2_0: -7639987265437018502
+      Thermometer_UI_2_1: -6515791977775221713
+      Thermometer_UI_2_2: 7287345023755441210
+      Thermometer_UI_2_3: -5286439521625532039
+      Thermometer_UI_2_4: -4218238159987448845
+      Thermometer_UI_2_5: 6068466215293129953
+      Thermometer_UI_2_6: -5721936422387285537
+      Thermometer_UI_2_7: -9167503280453003321
+      Thermometer_UI_2_8: -4194925717236525586
+      Thermometer_UI_2_9: 2599825292295294827
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
